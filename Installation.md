@@ -1,5 +1,4 @@
-## Installation ##
-This section describes how to install the plugin and get it working.
+This page describes how to install the plugin and get it working. There are three ways to install the plugin, plugins tab in the admin dashboard, zip download, or FTP.
 
 # Plugin Installation
 ### WP Plugins
