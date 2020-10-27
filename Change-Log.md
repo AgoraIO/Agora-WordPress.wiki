@@ -1,0 +1,45 @@
+### 1.0.0 ###
+* First version of this plugin.
+
+### 1.1.0 ###
+Hotfix - for environments where js global scope is limited to local file. Cleaned up some duplicate functions and ensure explicitly control scope.
+
+### 1.2.0 ###
+Hotfix - patch to fix ui button issue caused by UTILS naming collision. 
+
+### 1.3.0 ###
+Hotfix - patch to fix audience uid issue, where the audience uid in joinChannel did not match uid in token. 
+
+### 1.4 ###
+Updated to Agora WebSDK v3.0.2, fixed a patch for uid's.
+
+### 1.5 ###
+Updated to resolves issues with saving Agora Settings that are caused by plugin conflicts. Fixed grammer error. Release resolves issues:
+- [43](https://github.com/AgoraIO/Agora-Word-Press/issues/43) 
+- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
+
+### Version 1.5.1 ###
+Updated to resolves issues with saving Agora Settings. Release resolves issues:
+- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
+
+### Version 1.5.2 ###
+Updated to resolves issues with saving Agora Settings created by previous hotfix. Release resolves issues:
+- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
+
+### Version 1.6.2 ###
+Updated to resolves issues with with screen sharing in Chrome browser. Resolves issue with injected stream not displaying in broadcast channel. Release resolves issues:
+- [42](https://github.com/AgoraIO/Agora-Word-Press/issues/42) 
+- [60](https://github.com/AgoraIO/Agora-Word-Press/issues/60) 
+
+### Version 2.0.0 ###
+Updated with a new UI, improved screen sharing, multi-host broadcasts, real-time chat, and other features/improvements.
+- [47](https://github.com/AgoraIO/Agora-WordPress/issues/47) 
+- [48](https://github.com/AgoraIO/Agora-WordPress/issues/48) 
+- [49](https://github.com/AgoraIO/Agora-WordPress/issues/49) 
+- [50](https://github.com/AgoraIO/Agora-WordPress/issues/50) 
+- [62](https://github.com/AgoraIO/Agora-WordPress/issues/62) 
+- [63](https://github.com/AgoraIO/Agora-WordPress/issues/63) 
+- [65](https://github.com/AgoraIO/Agora-WordPress/issues/65) 
+- [66](https://github.com/AgoraIO/Agora-WordPress/issues/66) 
+- [67](https://github.com/AgoraIO/Agora-WordPress/issues/67) 
+- [71](https://github.com/AgoraIO/Agora-WordPress/issues/71)
