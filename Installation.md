@@ -6,7 +6,7 @@ This page describes how to install the plugin and get it working. There are thre
 2.  Search for Agora.io 
 3.  Click the Install Now button 
 4.  Once the plugin status changes to “Installed”, the Active button will appear. Click the Activate button.
-![WP Plugins Installation](https://miro.medium.com/max/1400/1*QIUW18Vh18jAN_6HIF3uRw.gif "WP Plugins Installation")
+![WP Plugins Installation](https://miro.medium.com/max/1280/1*STnI9NNzoY_WJixaQ89HHA.gif "WP Plugins Installation")
 
 ### Zip Upload
 1.  Visit the [Agora Video for WordPress plugin](https://wordpress.org/plugins/wp-agora-io/) page and download the plugin zip.
