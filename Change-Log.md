@@ -43,3 +43,10 @@ Updated with a new UI, improved screen sharing, multi-host broadcasts, real-time
 - [66](https://github.com/AgoraIO/Agora-WordPress/issues/66) 
 - [67](https://github.com/AgoraIO/Agora-WordPress/issues/67) 
 - [71](https://github.com/AgoraIO/Agora-WordPress/issues/71)
+
+### Version 2.0.1 ### 
+[Patch] fixes a broken image links in the prompt messages when user denies camera/mic permissions.
+
+### Version 2.0.2 ### 
+Resolves an issue with certain frameworks not enquing the RTM SDK correctly. 
+- [82](https://github.com/AgoraIO/Agora-WordPress/pull/82)
