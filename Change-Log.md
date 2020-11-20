@@ -50,3 +50,11 @@ Updated with a new UI, improved screen sharing, multi-host broadcasts, real-time
 ### Version 2.0.2 ### 
 Resolves an issue with certain frameworks not enquing the RTM SDK correctly. 
 - [82](https://github.com/AgoraIO/Agora-WordPress/pull/82)
+
+### Version 2.0.3 ###
+Resolves an issue with certain frameworks not enquing the RTM SDK correctly in full screen template. 
+- [84](https://github.com/AgoraIO/Agora-WordPress/pull/84)
+
+### Version 2.0.4 ###
+Resolves an issue with certain frameworks not enquing the RTC SDK correctly in audience client.
+- [87](https://github.com/AgoraIO/Agora-WordPress/pull/87) 
