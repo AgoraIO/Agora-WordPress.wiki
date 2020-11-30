@@ -58,3 +58,8 @@ Resolves an issue with certain frameworks not enquing the RTM SDK correctly in f
 ### Version 2.0.4 ###
 Resolves an issue with certain frameworks not enquing the RTC SDK correctly in audience client.
 - [87](https://github.com/AgoraIO/Agora-WordPress/pull/87) 
+
+### Version 2.0.5 ###
+Resolves an audi issue in broadcast mode. Adds a  "wait" time before total disconnecting Audience viewers, waits 10 seconds for broadcaster to reconnect before ending the broadcast.
+- [85](https://github.com/AgoraIO/Agora-WordPress/issues/85) 
+- [87](https://github.com/AgoraIO/Agora-WordPress/pull/87) 
