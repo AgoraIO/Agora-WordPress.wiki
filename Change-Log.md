@@ -1,35 +1,27 @@
-### 1.0.0 ###
-* First version of this plugin.
+### Version 2.0.6 ###
+Adds a patch for autoplay policy issues. When remote user joins, if browser autoplay policy blocks video with audio playback, the video will play without audio and the mute icon will appear. The user will need to click each remote video to enable the audio. The requirement for clicking each stream is to support Safari which has the strictest autoplay policy.
+- [85](https://github.com/AgoraIO/Agora-WordPress/issues/85) 
+- [92](https://github.com/AgoraIO/Agora-WordPress/pull/92) 
 
-### 1.1.0 ###
-Hotfix - for environments where js global scope is limited to local file. Cleaned up some duplicate functions and ensure explicitly control scope.
+### Version 2.0.5 ###
+Resolves an audi issue in broadcast mode. Adds a  "wait" time before total disconnecting Audience viewers, waits 10 seconds for broadcaster to reconnect before ending the broadcast.
+- [85](https://github.com/AgoraIO/Agora-WordPress/issues/85) 
+- [87](https://github.com/AgoraIO/Agora-WordPress/pull/87) 
 
-### 1.2.0 ###
-Hotfix - patch to fix ui button issue caused by UTILS naming collision. 
+### Version 2.0.4 ###
+Resolves an issue with certain frameworks not enquing the RTC SDK correctly in audience client.
+- [87](https://github.com/AgoraIO/Agora-WordPress/pull/87) 
 
-### 1.3.0 ###
-Hotfix - patch to fix audience uid issue, where the audience uid in joinChannel did not match uid in token. 
+### Version 2.0.3 ###
+Resolves an issue with certain frameworks not enquing the RTM SDK correctly in full screen template. 
+- [84](https://github.com/AgoraIO/Agora-WordPress/pull/84)
 
-### 1.4 ###
-Updated to Agora WebSDK v3.0.2, fixed a patch for uid's.
+### Version 2.0.2 ### 
+Resolves an issue with certain frameworks not enquing the RTM SDK correctly. 
+- [82](https://github.com/AgoraIO/Agora-WordPress/pull/82)
 
-### 1.5 ###
-Updated to resolves issues with saving Agora Settings that are caused by plugin conflicts. Fixed grammer error. Release resolves issues:
-- [43](https://github.com/AgoraIO/Agora-Word-Press/issues/43) 
-- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
-
-### Version 1.5.1 ###
-Updated to resolves issues with saving Agora Settings. Release resolves issues:
-- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
-
-### Version 1.5.2 ###
-Updated to resolves issues with saving Agora Settings created by previous hotfix. Release resolves issues:
-- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
-
-### Version 1.6.2 ###
-Updated to resolves issues with with screen sharing in Chrome browser. Resolves issue with injected stream not displaying in broadcast channel. Release resolves issues:
-- [42](https://github.com/AgoraIO/Agora-Word-Press/issues/42) 
-- [60](https://github.com/AgoraIO/Agora-Word-Press/issues/60) 
+### Version 2.0.1 ### 
+[Patch] fixes a broken image links in the prompt messages when user denies camera/mic permissions.
 
 ### Version 2.0.0 ###
 Updated with a new UI, improved screen sharing, multi-host broadcasts, real-time chat, and other features/improvements.
@@ -44,27 +36,35 @@ Updated with a new UI, improved screen sharing, multi-host broadcasts, real-time
 - [67](https://github.com/AgoraIO/Agora-WordPress/issues/67) 
 - [71](https://github.com/AgoraIO/Agora-WordPress/issues/71)
 
-### Version 2.0.1 ### 
-[Patch] fixes a broken image links in the prompt messages when user denies camera/mic permissions.
+### Version 1.6.2 ###
+Updated to resolves issues with with screen sharing in Chrome browser. Resolves issue with injected stream not displaying in broadcast channel. Release resolves issues:
+- [42](https://github.com/AgoraIO/Agora-Word-Press/issues/42) 
+- [60](https://github.com/AgoraIO/Agora-Word-Press/issues/60) 
 
-### Version 2.0.2 ### 
-Resolves an issue with certain frameworks not enquing the RTM SDK correctly. 
-- [82](https://github.com/AgoraIO/Agora-WordPress/pull/82)
+### Version 1.5.2 ###
+Updated to resolves issues with saving Agora Settings created by previous hotfix. Release resolves issues:
+- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
 
-### Version 2.0.3 ###
-Resolves an issue with certain frameworks not enquing the RTM SDK correctly in full screen template. 
-- [84](https://github.com/AgoraIO/Agora-WordPress/pull/84)
+### Version 1.5.1 ###
+Updated to resolves issues with saving Agora Settings. Release resolves issues:
+- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
 
-### Version 2.0.4 ###
-Resolves an issue with certain frameworks not enquing the RTC SDK correctly in audience client.
-- [87](https://github.com/AgoraIO/Agora-WordPress/pull/87) 
+### 1.5 ###
+Updated to resolves issues with saving Agora Settings that are caused by plugin conflicts. Fixed grammer error. Release resolves issues:
+- [43](https://github.com/AgoraIO/Agora-Word-Press/issues/43) 
+- [52](https://github.com/AgoraIO/Agora-Word-Press/issues/52) 
 
-### Version 2.0.5 ###
-Resolves an audi issue in broadcast mode. Adds a  "wait" time before total disconnecting Audience viewers, waits 10 seconds for broadcaster to reconnect before ending the broadcast.
-- [85](https://github.com/AgoraIO/Agora-WordPress/issues/85) 
-- [87](https://github.com/AgoraIO/Agora-WordPress/pull/87) 
+### 1.4 ###
+Updated to Agora WebSDK v3.0.2, fixed a patch for uid's.
 
-### Version 2.0.5 ###
-Adds a patch for autoplay policy issues. When remote user joins, if browser autoplay policy blocks video with audio playback, the video will play without audio and the mute icon will appear. The user will need to click each remote video to enable the audio. The requirement for clicking each stream is to support Safari which has the strictest autoplay policy.
-- [85](https://github.com/AgoraIO/Agora-WordPress/issues/85) 
-- [92](https://github.com/AgoraIO/Agora-WordPress/pull/92) 
+### 1.3.0 ###
+Hotfix - patch to fix audience uid issue, where the audience uid in joinChannel did not match uid in token. 
+
+### 1.2.0 ###
+Hotfix - patch to fix ui button issue caused by UTILS naming collision. 
+
+### 1.1.0 ###
+Hotfix - for environments where js global scope is limited to local file. Cleaned up some duplicate functions and ensure explicitly control scope.
+
+### 1.0.0 ###
+* First version of this plugin.
