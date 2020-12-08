@@ -63,3 +63,8 @@ Resolves an issue with certain frameworks not enquing the RTC SDK correctly in a
 Resolves an audi issue in broadcast mode. Adds a  "wait" time before total disconnecting Audience viewers, waits 10 seconds for broadcaster to reconnect before ending the broadcast.
 - [85](https://github.com/AgoraIO/Agora-WordPress/issues/85) 
 - [87](https://github.com/AgoraIO/Agora-WordPress/pull/87) 
+
+### Version 2.0.5 ###
+Adds a patch for autoplay policy issues. When remote user joins, if browser autoplay policy blocks video with audio playback, the video will play without audio and the mute icon will appear. The user will need to click each remote video to enable the audio. The requirement for clicking each stream is to support Safari which has the strictest autoplay policy.
+- [85](https://github.com/AgoraIO/Agora-WordPress/issues/85) 
+- [92](https://github.com/AgoraIO/Agora-WordPress/pull/92) 
