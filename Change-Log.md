@@ -1,3 +1,23 @@
+### Version 3.0.0 ###
+Adds new features, exposes more customizations, and resolves some issues.
+  - Channel Admin user
+  - Embed cloud recordings using shortcodes
+  - Option to enable pre-call/device-test view
+  - Floating or Grid layout option per channel
+  - Color customizations for all UI elements
+  - Cloud recording settings for individual or composite recordings
+  - Option to limit # of "hosts" within a communication channel (non-user specific)
+  - Set an Admin Host to allow for moderator controls within a channel
+  - Improved handling for browser "auto-play" policies
+  - Auto-mute mic/audio on channel start
+  - Chat now supports sending and receiving files (limited to specific common file types)
+  - Resolves issues 
+    -- [44](https://github.com/AgoraIO/Agora-WordPress/issues/44)
+    -- [53](https://github.com/AgoraIO/Agora-WordPress/issues/53) 
+    -- [101](https://github.com/AgoraIO/Agora-WordPress/issues/101) 
+    -- [103](https://github.com/AgoraIO/Agora-WordPress/issues/103) 
+
+
 ### Version 2.0.9 ###
 Resolves an issue with the UI for channels containing more than 9 streams.
 
