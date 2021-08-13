@@ -11,7 +11,7 @@ Adds new features, exposes more customizations, and resolves some issues.
   - Improved handling for browser "auto-play" policies
   - Auto-mute mic/audio on channel start
   - Chat now supports sending and receiving files (limited to specific common file types)
-  - Resolves issues: [44](https://github.com/AgoraIO/Agora-WordPress/issues/44), [53](https://github.com/AgoraIO/Agora-WordPress/issues/53), [101](https://github.com/AgoraIO/Agora-WordPress/issues/101), [103](https://github.com/AgoraIO/Agora-WordPress/issues/103) 
+  - Resolves issues: [44](https://github.com/AgoraIO/Agora-WordPress/issues/44), [53](https://github.com/AgoraIO/Agora-WordPress/issues/53) , [55](https://github.com/AgoraIO/Agora-WordPress/issues/55), [62](https://github.com/AgoraIO/Agora-WordPress/issues/62), [66](https://github.com/AgoraIO/Agora-WordPress/issues/66)  , [94](https://github.com/AgoraIO/Agora-WordPress/issues/94), [101](https://github.com/AgoraIO/Agora-WordPress/issues/101) , [103](https://github.com/AgoraIO/Agora-WordPress/issues/103)
 
 
 ### Version 2.0.9 ###
