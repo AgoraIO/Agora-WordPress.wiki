@@ -10,7 +10,7 @@ Adds new features, exposes more customizations, and resolves some issues.
   - Set an Admin Host to allow for moderator controls within a channel
   - Improved handling for browser "auto-play" policies
   - Auto-mute mic/audio on channel start
-  - Chat now supports sending and receiving files (limited to specific common file types)
+  - Chat now supports sending and receiving files (limited to .jpg, .jpeg, .gif, .png, .bmp, .svg, .tiff, .aif, .cda, .mid, .midi, .mp3, .mpa, .ogg, .wav, .wma, .mp4, .mov, .mpeg, .mkv, .7z, .arj, .deb, .pkg, .rar, .rpm, .targz, .z, .zip, .pdf, .csv, .log, .json, .doc, .docx, .rtf, .tex, .txt, .wpd , .odt,x.ls, .xlsx, .key, .odp, .pps, .ppt, .pptx file types)
   - Resolves issues: [44](https://github.com/AgoraIO/Agora-WordPress/issues/44), [53](https://github.com/AgoraIO/Agora-WordPress/issues/53) , [55](https://github.com/AgoraIO/Agora-WordPress/issues/55), [62](https://github.com/AgoraIO/Agora-WordPress/issues/62), [66](https://github.com/AgoraIO/Agora-WordPress/issues/66)  , [94](https://github.com/AgoraIO/Agora-WordPress/issues/94), [101](https://github.com/AgoraIO/Agora-WordPress/issues/101) , [103](https://github.com/AgoraIO/Agora-WordPress/issues/103)
 
 
